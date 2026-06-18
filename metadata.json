@@ -1,0 +1,6 @@
+{
+  "name": "الأمل تيليكوم",
+  "description": "نظام الأمل تيليكوم المتكامل لخدمات الاتصالات والدفع الإلكتروني والحوالات المالية والوكلاء",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
